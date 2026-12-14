@@ -1,0 +1,9 @@
+[package]
+name = "imtui"
+version = "0.1.0"
+edition = "2024"
+description = "Double-buffered, immediate-mode TUI toolkit"
+license = "MIT"
+
+[dependencies]
+libc = "0.2"
